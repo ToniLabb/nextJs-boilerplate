@@ -1,0 +1,38 @@
+{
+  "Navigation": {
+    "primaryNavigation": "Primary navigation",
+    "home": "Home",
+    "about": "About"
+  },
+  "Home": {
+    "metaTitle": "NextStarter — Multilingual Next.js starter with SEO and SSR theming",
+    "metaDescription": "Start a Next.js site with localized routes, server-rendered themes, technical SEO, TypeScript and Tailwind CSS already connected.",
+    "homeLabel": "NextStarter home",
+    "languageLabel": "Choose language",
+    "eyebrow": "The site foundation is already wired",
+    "title": "Build the product. Skip the setup loop.",
+    "description": "Start with localized routing, SSR theme persistence, technical SEO and strict tooling working together—then replace the demo with your product.",
+    "primaryCta": "See what is included",
+    "secondaryCta": "Read Next.js docs",
+    "aboutCta": "Try localized routing",
+    "featuresEyebrow": "Built for the real web",
+    "featuresTitle": "The important defaults, without product baggage.",
+    "performanceTitle": "Server first",
+    "performanceBody": "React Server Components render the landing page without shipping unnecessary client JavaScript.",
+    "seoTitle": "SEO by design",
+    "seoBody": "Canonical URLs, language alternates, Open Graph, robots, sitemap, manifest and structured data work together.",
+    "foundationTitle": "Small, typed core",
+    "foundationBody": "TypeScript, strict checks, Tailwind CSS and a deliberately compact file structure make iteration predictable.",
+    "footer": "Built as a clean foundation for the next idea."
+  },
+  "About": {
+    "metaTitle": "About this Next.js starter | NextStarter",
+    "metaDescription": "See how NextStarter handles localized slugs, server rendering and reusable site foundations.",
+    "eyebrow": "Localized route example",
+    "title": "One page, the right slug in every language.",
+    "description": "This page lives at /about in English and /sobre-el-proyecto in Spanish while sharing a single route and implementation.",
+    "sectionTitle": "Typed multilingual navigation",
+    "sectionBody": "next-intl maps each public pathname by locale. The language switcher keeps visitors on the equivalent page, and SEO metadata exposes every alternate URL.",
+    "footer": "A practical example of locale-aware routing."
+  }
+}

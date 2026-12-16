@@ -1,0 +1,38 @@
+{
+  "Navigation": {
+    "primaryNavigation": "Navegación principal",
+    "home": "Inicio",
+    "about": "Sobre el proyecto"
+  },
+  "Home": {
+    "metaTitle": "NextStarter — Starter Next.js multilingüe con SEO y temas SSR",
+    "metaDescription": "Empieza un sitio Next.js con rutas localizadas, temas renderizados en servidor, SEO técnico, TypeScript y Tailwind CSS ya conectados.",
+    "homeLabel": "Inicio de NextStarter",
+    "languageLabel": "Elegir idioma",
+    "eyebrow": "La base del sitio ya está conectada",
+    "title": "Construye el producto. Evita repetir la configuración.",
+    "description": "Empieza con routing localizado, tema persistente mediante SSR, SEO técnico y herramientas estrictas funcionando juntas; después sustituye la demo por tu producto.",
+    "primaryCta": "Ver qué incluye",
+    "secondaryCta": "Leer la documentación",
+    "aboutCta": "Probar rutas localizadas",
+    "featuresEyebrow": "Preparado para la web real",
+    "featuresTitle": "Los ajustes importantes, sin lastre de producto.",
+    "performanceTitle": "Servidor primero",
+    "performanceBody": "Los React Server Components renderizan la landing sin enviar JavaScript de cliente innecesario.",
+    "seoTitle": "SEO desde el diseño",
+    "seoBody": "URLs canónicas, idiomas alternativos, Open Graph, robots, sitemap, manifest y datos estructurados trabajan juntos.",
+    "foundationTitle": "Núcleo pequeño y tipado",
+    "foundationBody": "TypeScript, comprobaciones estrictas, Tailwind CSS y una estructura compacta hacen que iterar sea predecible.",
+    "footer": "Construido como una base limpia para la próxima idea."
+  },
+  "About": {
+    "metaTitle": "Sobre este starter de Next.js | NextStarter",
+    "metaDescription": "Descubre cómo NextStarter gestiona slugs localizados, renderizado servidor y bases reutilizables.",
+    "eyebrow": "Ejemplo de ruta localizada",
+    "title": "Una página, el slug correcto en cada idioma.",
+    "description": "Esta página vive en /about en inglés y /sobre-el-proyecto en español, compartiendo una única ruta e implementación.",
+    "sectionTitle": "Navegación multiidioma tipada",
+    "sectionBody": "next-intl mapea cada ruta pública por idioma. El selector mantiene al visitante en la página equivalente y el SEO publica todas las URLs alternativas.",
+    "footer": "Un ejemplo práctico de routing consciente del idioma."
+  }
+}
