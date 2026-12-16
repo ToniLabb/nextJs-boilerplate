@@ -55,6 +55,9 @@ a {
   color: inherit;
   text-decoration: none;
 }
+.accent-button {
+  color: var(--accent-text);
+}
 .site-header,
 main,
 footer {

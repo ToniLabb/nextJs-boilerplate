@@ -148,14 +148,6 @@ Because theme selection is read from a cookie, this version is not a fully stati
 
 Small, focused contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
-## Repository metadata
-
-Suggested GitHub description:
-
-> Multilingual Next.js starter with localized routes, SSR theming, technical SEO, strict TypeScript, and Tailwind CSS.
-
-Suggested topics: `nextjs`, `nextjs-template`, `typescript`, `react`, `app-router`, `i18n`, `seo`, `ssr`, `tailwindcss`, `starter-template`.
-
 ## License
 
 Licensed under the [MIT License](LICENSE).
